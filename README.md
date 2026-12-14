@@ -2,7 +2,9 @@
 
 > Check the learning, not the text: evidence from the writing process plus a short viva about the student's own work, as a fair alternative to AI-text detectors.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/ibru8171/ai-proof-of-learning/actions/workflows/tests.yml/badge.svg)](https://github.com/ibru8171/ai-proof-of-learning/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+![✍️ Proof of Learning screenshot](docs/screenshot.png)
 
 ## The problem it solves
 
