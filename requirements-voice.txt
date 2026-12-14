@@ -1,0 +1,2 @@
+# Optional: answer the viva by voice
+faster-whisper>=1.0
